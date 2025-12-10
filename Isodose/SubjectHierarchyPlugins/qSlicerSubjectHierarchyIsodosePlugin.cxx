@@ -102,7 +102,6 @@ double qSlicerSubjectHierarchyIsodosePlugin::canOwnSubjectHierarchyItem(vtkIdTyp
 {
   if (!itemID)
   {
-    qCritical() << Q_FUNC_INFO << ": Invalid input item";
     return 0.0;
   }
   vtkMRMLSubjectHierarchyNode* shNode = qSlicerSubjectHierarchyPluginHandler::instance()->subjectHierarchyNode();
@@ -135,7 +134,6 @@ QIcon qSlicerSubjectHierarchyIsodosePlugin::icon(vtkIdType itemID)
 
   if (!itemID)
   {
-    qCritical() << Q_FUNC_INFO << ": Invalid input item";
     return QIcon();
   }
 

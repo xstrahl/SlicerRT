@@ -856,7 +856,6 @@ void vtkSlicerIsodoseModuleLogic::UpdateDoseColorTableFromIsodose(vtkMRMLIsodose
   vtkMRMLScalarVolumeNode* doseVolumeNode = parameterNode->GetDoseVolumeNode();
   if (!doseVolumeNode || !doseVolumeNode->GetImageData())
   {
-    vtkErrorMacro("UpdateDoseColorTableFromIsodose: Invalid dose volume");
     return;
   }
   vtkMRMLScalarVolumeDisplayNode* doseVolumeDisplayNode = vtkMRMLScalarVolumeDisplayNode::SafeDownCast(

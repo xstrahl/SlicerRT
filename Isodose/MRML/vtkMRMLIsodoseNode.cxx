@@ -173,7 +173,6 @@ void vtkMRMLIsodoseNode::SetAndObserveColorTableNode(vtkMRMLColorTableNode* node
   vtkMRMLScalarVolumeNode* doseVolumeNode = this->GetDoseVolumeNode();
   if (!doseVolumeNode)
   {
-    vtkErrorMacro("SetAndObserveColorTableNode: No dose volume node found. Isodose color table node is associated to dose volume nodes.");
     return;
   }
 

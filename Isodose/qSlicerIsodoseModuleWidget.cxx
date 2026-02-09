@@ -784,7 +784,6 @@ void qSlicerIsodoseModuleWidget::updateScalarBarsFromSelectedColorTable()
   vtkMRMLScalarVolumeNode* doseVolumeNode = d->IsodoseNode->GetDoseVolumeNode();
   if (!doseVolumeNode)
   {
-    qWarning() << Q_FUNC_INFO << ": No dose volume node is selected";
     return;
   }
   vtkMRMLSubjectHierarchyNode* shNode = vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode(this->mrmlScene());
